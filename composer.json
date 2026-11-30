@@ -1,5 +1,5 @@
 {
-    "name": "jeremylichtman/cdf_genearator",
+    "name": "jeremylichtman/cdf_generator",
     "description": "A port to PHP from Python of the Metaculus CDF 201-value generator code.",
     "keywords": ["LLM", "Predictions", "Prediction Workflow"],
     "license": "BSD-3-Clause",
